@@ -1,0 +1,74 @@
+:root {
+    --main-color:#056b9b;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body>.main {
+   width: 100%;
+   height: 100%; 
+}
+.main>.header{
+    width: 100%;
+    height: 80px;
+    background: var(--main-color);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.header p {
+    font-size: 20px;
+    text-align: center;
+}
+.main>.body>h1{
+    color: var(--main-color);
+    font-size: 30px;
+    width: 80%;
+    margin: auto;
+    margin-top: 12px;
+    font-weight: bold;
+    font-style: italic;
+    text-align: center;
+}
+
+.main p{
+    text-align: center;
+}
+.main .encode-decode{
+    width: 100%;
+    height: auto;
+    position: relative;
+    display: flex;
+    width: 80%;
+    margin: auto;
+    margin-top: 40px;
+    gap: 12px;
+}
+
+.main .description-card{
+    width: 70%;
+    margin: auto;
+    margin-top: 20px;
+    border: solid 1px #b1b1b180;
+    border-radius: 12px;
+    padding: 12px;
+}
+.main h1{
+    color: var(--main-color);
+    text-align: center;
+    font-style: italic;
+}
+.doc {
+    width: 80%;
+    margin: auto;
+    position: relative;
+}
+.doc li{
+    list-style-position: inside;
+    margin-top: 12px;
+}

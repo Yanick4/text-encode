@@ -1,0 +1,149 @@
+:root {
+    --main-color:#056b9b;
+    --second-color: #021822;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body>.main {
+   width: 100%;
+   height: 100%; 
+}
+.main>.header{
+    width: 100%;
+    height: 80px;
+    background: var(--main-color);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.header p {
+    font-size: 20px;
+    text-align: center;
+}
+.main>.body>h1{
+    color: var(--main-color);
+    font-size: 30px;
+    width: 80%;
+    margin: auto;
+    margin-top: 12px;
+    font-weight: bold;
+    font-style: italic;
+    text-align: center;
+}
+
+.main p{
+    text-align: center;
+}
+.main .encode-decode{
+    width: 100%;
+    height: auto;
+    position: relative;
+    display: flex;
+    width: 80%;
+    margin: auto;
+    margin-top: 40px;
+    gap: 12px;
+}
+
+.main .encode-decode div{
+    flex: 5;
+    border: solid #b1b1b180 1px;
+    border-radius: 12px;
+    padding: 12px;
+    position: relative;
+    margin-bottom: 12px;
+}
+
+.main .encode-decode div h2{
+    color: var(--main-color);
+    text-align: center;
+    font-style: italic;
+}
+
+.main .encode-decode div form{
+    width: calc(100% - 24px);
+    position: relative;
+}
+.main .encode-decode div form .error{
+    width: 100%;
+    background: #e6797969;
+    text-align: center;
+    height: auto;
+    display: none;
+}
+.main
+.encode-decode div form div {
+    width: 100%;
+    height: 40px;
+    position: relative;
+    border: none;
+}
+.main input {
+    border:1px solid #b1b1b180;
+    border-radius: 12px;
+    outline: none;
+    color: #333;
+    text-indent: 30px;
+    width: 100%;
+    height: 100%;
+}
+.main button{
+    background-color: var(--main-color);
+    color: #fff;
+    border-radius: 12px;
+    margin: auto;
+    height: 40px;
+    cursor: pointer;
+    font-weight: bold;
+    border: solid #b1b1b180 1px;
+    width: 70%;
+    margin-top: 12px;
+    position: relative;
+    display: block;
+}
+
+.main .result{
+    width: calc(100% - 24px);
+    margin: auto;
+    border: solid 1px #b1b1b180;
+    background-color: #b1b1b150;
+    position: relative;
+    border-radius: 3px;
+    min-height: 100px;
+    margin-top: 12px;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+    resize: vertical;
+    white-space: pre-wrap;
+}
+.see-more {
+    width: 100%;
+    margin-top: 23px;
+
+}
+.see-more a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    width: 250px;
+    background: var(--main-color);
+    text-decoration: none;
+    color: #fff;
+    border: solid #b1b1b150 1px;
+    height: 40px;
+    border-radius: 12px;
+    margin: auto;
+}
+
+@media (max-width:720px) {
+    .main .encode-decode{
+        display: block;
+    }
+}
